@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Charlotte & Julian — Wedding Invitation</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="loader"><div class="loader-logo">C <span>♥</span> J</div><div class="loader-orbit"></div><small>A CELEBRATION OF LOVE</small></div>
+<div id="petals"></div>
+
+<section id="opening" class="opening">
+  <div class="opening-glow"></div>
+  <div class="envelope-scene">
+    <div class="envelope" id="envelope">
+      <div class="env-back"></div>
+      <div class="invitation-card">
+        <div class="card-inner">
+          <small>THE WEDDING OF</small>
+          <strong>Charlotte<br><i>&amp;</i><br>Julian</strong>
+          <span>With love, we invite you</span>
+        </div>
+      </div>
+      <div class="env-flap"></div>
+      <div class="env-front"></div>
+      <button id="seal" class="seal" aria-label="Open invitation"><span>C</span><b>♥</b><span>J</span></button>
+    </div>
+  </div>
+  <div class="opening-copy">
+    <small>A DESTINATION CELEBRATION</small>
+    <h1>Tap to open</h1>
+    <p>☝ &nbsp; OPEN OUR INVITATION</p>
+  </div>
+</section>
+
+<main id="content" hidden>
+<section class="hero section">
+  <div class="hero-bg"><div class="hero-monogram">C <span>♥</span> J</div></div>
+  <div class="hero-shade"></div>
+  <div class="hero-content">
+    <small>TOGETHER WITH THEIR FAMILIES</small>
+    <h1><span id="bride"></span><i>&amp;</i><span id="groom"></span></h1>
+    <p>invite you to celebrate the beginning of forever.</p>
+    <hr><strong id="heroDate"></strong><label id="heroVenue"></label>
+  </div>
+</section>
+
+
+<section class="section scratch-section">
+  <div class="heading"><small>A LITTLE SECRET</small><h2>Reveal what is waiting</h2><p>Scratch the heart. When 60% is revealed, the secret will burst open.</p></div>
+  <div class="scratch-wrap">
+    <div class="heart-card">
+      <div class="scratch-message"><small>OUR SPECIAL DAY</small><b>♥</b><span>SCRATCH TO REVEAL</span></div>
+      <div class="date-under-scratch">
+        <small>THE DATE IS SET</small>
+        <strong id="scratchDate"></strong>
+        <em id="scratchVenue"></em>
+      </div>
+      <canvas id="scratch"></canvas>
+    </div>
+    <div class="scratch-progress"><span id="scratchProgress"></span></div>
+    <p class="instruction">☝ &nbsp; SCRATCH THE HEART</p>
+  </div>
+</section>
+
+<section class="section events" id="events">
+  <div class="heading"><small>THE CELEBRATION</small><h2>Wedding Events</h2><p>Three moments, one unforgettable celebration.</p></div>
+  <div class="event-grid">
+    <article><span>01</span><h3>The Ceremony</h3><b>4:00 PM</b><p>Saturday · September 26, 2026<br>Villa d'Este<br>Lake Como, Italy</p></article>
+    <article><span>02</span><h3>The Reception</h3><b>7:00 PM</b><p>Saturday · September 26, 2026<br>Villa d'Este<br>Lake Como, Italy</p></article>
+    <article><span>03</span><h3>The Brunch</h3><b>11:00 AM</b><p>Sunday · September 27, 2026<br>Lake Como, Italy</p></article>
+  </div>
+</section>
+
+<section class="section unlock-section">
+  <div class="heading"><small>A MOMENT TO REMEMBER</small><h2>Unlock our celebration</h2><p>Tap the lock to discover a little note about the day.</p></div>
+  <button id="lockBtn" class="lock"><span class="shackle"></span><span class="lock-body">♥</span><small>TAP TO UNLOCK</small></button>
+  <div id="lockReveal" class="reveal"><h3>Come celebrate, laugh, dance and make memories with us.</h3></div>
+</section>
+
+<section class="section rings-section">
+  <div class="heading"><small>FOREVER</small><h2>Two hearts, one promise</h2><p>Tap the rings to bring them together.</p></div>
+  <button id="ringsBtn" class="rings" aria-label="Join rings"><i></i><i></i><b>C <span>♥</span> J</b></button>
+</section>
+
+<section class="section countdown-section">
+  <div class="heading"><small>COUNTING THE MOMENTS</small><h2>Until we say “I do”</h2></div>
+  <div id="countdown" class="countdown"><div><b id="days">00</b><small>DAYS</small></div><div><b id="hours">00</b><small>HOURS</small></div><div><b id="minutes">00</b><small>MINUTES</small></div><div><b id="seconds">00</b><small>SECONDS</small></div></div>
+  <div id="today" class="today">Today is the day. ♥</div>
+</section>
+
+<section class="section location">
+  <div class="location-card">
+    <small>WHERE WE SAY I DO</small><h2 id="venue"></h2><p id="location"></p>
+    <div class="map-art"><span>LAKE COMO</span><b>♥</b></div>
+    <a id="mapBtn" class="gold" target="_blank" rel="noopener">VIEW LOCATION</a>
+    <button id="calendarBtn" class="outline">SAVE THE DATE</button>
+  </div>
+</section>
+
+<section class="section blessing">
+  <div class="blessing-card"><small>WITH LOVE &amp; GRATITUDE</small>
+    <h2>Your presence, your prayers and your blessings will make our celebration even more meaningful.</h2>
+    <hr><p>With love,</p><h3 id="closingNames"></h3><b>C <span>♥</span> J</b>
+    <p class="closing">Thank you for being part of our story.<br><em>Forever begins here.</em></p>
+  </div>
+</section>
+</main>
+
+<div class="floating-actions"><button id="musicBtn">♪ <span>MUSIC</span></button><button id="shareBtn">↗ <span>WHATSAPP</span></button></div>
+<audio id="music" preload="auto">
+  <source src="assets/music/wedding-song.mp3" type="audio/mpeg">
+</audio>
+<script src="script.js"></script>
+</body>
+</html>
